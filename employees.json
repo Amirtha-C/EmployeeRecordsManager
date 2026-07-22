@@ -1,0 +1,26 @@
+[
+    {
+        "employee_id": 101,
+        "name": "Amirtha",
+        "department": "IT",
+        "role": "Developer",
+        "salary": 60000,
+        "status": "Active"
+    },
+    {
+        "employee_id": 102,
+        "name": "Divya",
+        "department": "IT",
+        "role": "Developer",
+        "salary": 70000,
+        "status": "Active"
+    },
+    {
+        "employee_id": 103,
+        "name": "Nisha",
+        "department": "Finance",
+        "role": "Analyst",
+        "salary": 55000,
+        "status": "Inactive"
+    }
+]
